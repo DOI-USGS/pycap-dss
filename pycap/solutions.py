@@ -1120,7 +1120,7 @@ def _calc_deltaQ(Q):
     # special case for starting with 0 pumping
     if Q.index[0] not in deltaQ.index:
         deltaQ.loc[Q.index[0]] = Q.iloc[0]
-        deltaQ.sort_index(inplace=True)
+        deltaQ = deltaQ.sort_index()
     return deltaQ
 
 
