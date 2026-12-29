@@ -64,3 +64,8 @@ Version 1.3.2 (2026-12-29)
 ---------------------------
 * Minor bugfixes
     * remove a couple instances of inplace=True for sorting to suppress pandas 3.1+ deprecation warning
+
+Version 1.3.3 (2026-12-29)
+---------------------------
+* Python version bump
+    * setting python to version 3.14
