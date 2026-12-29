@@ -4,7 +4,7 @@ pycap-dss
 For current development version please go to: https://github.com/DOI-USGS/pycap-dss  
 
 
-Version 1.3.2
+Version 1.3.3
 -------------
 [![Tests](https://github.com/DOI-USGS/pycap-dss/actions/workflows/test.yaml/badge.svg)](https://github.com/DOI-USGS/pycap-dss/actions/workflows/test.yaml)
 [![PyPI version](https://badge.fury.io/py/pycap-dss.svg)](https://badge.fury.io/py/pycap-dss)
