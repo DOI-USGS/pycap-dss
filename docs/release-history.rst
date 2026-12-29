@@ -59,3 +59,8 @@ Version 1.3.1 (2026-08-04)
 * Minor bugfixes. 
     * fix failing assert when using time series pumping with AnalysisProject
     * some CI changes for performance
+
+Version 1.3.2 (2026-12-29)
+---------------------------
+* Minor bugfixes
+    * remove a couple instances of inplace=True for sorting to suppress pandas 3.1+ deprecation warning
