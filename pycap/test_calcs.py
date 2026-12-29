@@ -725,7 +725,7 @@ def SIR2009_5003_Table2_Batch_results():
     check_df = pd.read_csv(
         datapath / "SIR2009_5003_Table2_Batch.csv", dtype=float
     )
-    check_df.set_index("Valley_segment", inplace=True)
+    check_df.set_index("Valley_segment")
 
     return check_df
 
